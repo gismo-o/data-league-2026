@@ -1,0 +1,15 @@
+# Yarışma ham verileri (Git'e gönderilmez)
+data/
+*.csv
+*.json
+harita.txt
+
+# Yerel / geçici çıktılar
+outputs/anahtarlar.txt
+anahtarlar.txt
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
