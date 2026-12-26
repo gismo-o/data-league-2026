@@ -1,8 +1,5 @@
 # DATA LEAGUE 2026 · 3. Yarışma: Green City
 
-> **Durum:** Yarışma devam etmektedir — repository şu an **Private** olarak tutulmaktadır.  
-> **Veri Politikası:** Ham yarışma veri dosyaları `.gitignore` ile dışlanmıştır ve repository içinde yer almaz.
-
 Bu proje, [DATA LEAGUE 2026 · 3. Yarışma: Green City](https://dataleague.turkishai.community/green-city) kapsamında verilen 7 veri temizleme / analiz / optimizasyon modülünü uçtan uca çözen ve sonuçları **Yeşil Şehir Endeksi** formülünde birleştiren temiz bir Jupyter Notebook çalışmasıdır.
 
 ## Proje Yapısı
@@ -59,7 +56,7 @@ green-city-data-league-2026/
 
 ### Final · Yeşil Şehir Endeksi
 
-$$\text{Endeks} = \operatorname{round}\left(\frac{(K_3 \cdot K_4 + K_6) \cdot 1000}{K_1 + K_2 + K_5 + K_7 / 1000}\right) = \operatorname{round}\left(\frac{12063 \cdot 1000}{77010.634}\right) = \mathbf{157}$$
+$$\text{Endeks} = \text{round}\left(\frac{(K_3 \cdot K_4 + K_6) \cdot 1000}{K_1 + K_2 + K_5 + K_7 / 1000}\right) = \text{round}\left(\frac{12063 \cdot 1000}{77010.634}\right) = \mathbf{157}$$
 
 ## Görseller
 
